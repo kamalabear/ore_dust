@@ -29,6 +29,12 @@ minetest.register_craftitem("ore_dust:coal_dust", {
     groups = {mineral_dust=1},
 })
 
+minetest.register_craftitem("ore_dust:obsidian_dust", {
+    description = "Obsidian Dust",
+    inventory_image = "coal_dust.png^[colorize:#4a1d63:95",
+    groups = {mineral_dust=1},
+})
+
 -- Register crafting recipes to convert dust back to items
 minetest.register_craft({
     output = "default:diamond",
