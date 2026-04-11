@@ -1,5 +1,5 @@
-local modpath = minetest.get_modpath("mineral_dust")
+local modpath = minetest.get_modpath("ore_dust")
 
-print("[Mineral Dust] Loading...")
+print("[Ore Dust] Loading...")
 
 dofile(modpath.."/dusts.lua")
