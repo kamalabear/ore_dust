@@ -2,7 +2,7 @@
 
 ## What it does
 
-Ore Dust provides a collection of mineral dusts — finely ground versions of ores and gems — that can be reassembled into their original ingots or gems through crafting. Each dust is marked with the `mineral_dust` group, making them recognizable to other mods.
+Ore Dust provides a collection of mineral dusts — finely ground versions of ores and gems — that can be reassembled into their original ingots or gems through crafting. Each dust is a placeable node marked with the `mineral_dust` group, making it recognizable to other mods.
 
 Dusts are commonly dropped as bonus loot from crucible-type smelters (like the Lava Crucible), and they can also be obtained by crafting.
 
@@ -12,38 +12,38 @@ Dusts are commonly dropped as bonus loot from crucible-type smelters (like the L
 
 ### Core dusts (always available)
 
-| Dust | Crafted from | Stack size |
+| Dust | Crafted from | Placeable |
 |------|--------------|-----------|
-| Diamond Dust | 1× Diamond (gem) | 64 |
-| Gold Dust | 1× Gold Ingot | 64 |
-| Copper Dust | 1× Copper Ingot | 64 |
-| Iron Dust | 1× Iron Ingot | 64 |
-| Coal Dust | 1× Coal Lump | 64 |
-| Obsidian Dust | 1× Obsidian | 64 |
-| Silver Dust | 1× Silver Ingot (moreores) | 64 |
-| Indium Dust | 1× Indium Ingot (moreores) | 64 |
+| Diamond Dust | 1× Diamond (gem) | Yes |
+| Gold Dust | 1× Gold Ingot | Yes |
+| Copper Dust | 1× Copper Ingot | Yes |
+| Iron Dust | 1× Iron Ingot | Yes |
+| Coal Dust | 1× Coal Lump | Yes |
+| Obsidian Dust | 1× Obsidian | Yes |
 
 ### Optional dusts (with moreores)
 
 When the `moreores` mod is installed:
 
-| Dust | Crafted from | Stack size |
+| Dust | Crafted from | Placeable |
 |------|--------------|-----------|
-| Tin Dust | 1× Tin Ingot | 64 |
-| Mithril Dust | 1× Mithril Ingot | 64 |
+| Silver Dust | 1× Silver Ingot | Yes |
+| Tin Dust | 1× Tin Ingot | Yes |
+| Mithril Dust | 1× Mithril Ingot | Yes |
 
 ---
 
 ## Crafting dusts
 
-Each dust is registered as a shapeless craft recipe:
+Each dust is registered with a 3x3 recipe:
 
-**9× [Dust] → 1× [Ingot/Gem]**
+**3x3 [Dust] → 1x [Ingot/Gem]**
 
 Examples:
 - 9× Diamond Dust → 1× Diamond
 - 9× Gold Dust → 1× Gold Ingot
 - 9× Coal Dust → 1× Coal Lump
+- 9× Silver Dust → 1× Silver Ingot (only with moreores)
 - 9× Tin Dust → 1× Tin Ingot (only with moreores)
 
 Use your recipe book (if enabled) to see all available conversions.
@@ -51,6 +51,10 @@ Use your recipe book (if enabled) to see all available conversions.
 ---
 
 ## Using dusts
+
+### As placeable decoration
+
+Dusts can be placed on the ground as small piles for builds and scene dressing.
 
 ### In crucible smelters
 

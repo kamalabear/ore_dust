@@ -1,39 +1,33 @@
--- Register dust items
-minetest.register_craftitem("ore_dust:diamond_dust", {
-    description = "Diamond Dust",
-    inventory_image = "diamond_dust.png",
-    groups = {mineral_dust=1},
-})
+local function register_placeable_dust(name, description, image)
+    minetest.register_node(name, {
+        description = description,
+        drawtype = "plantlike",
+        visual_scale = 0.4,
+        tiles = {image},
+        inventory_image = image,
+        wield_image = image,
+        paramtype = "light",
+        sunlight_propagates = true,
+        walkable = false,
+        buildable_to = true,
+        floodable = true,
+        groups = {
+            mineral_dust = 1,
+            attached_node = 1,
+            snappy = 3,
+            oddly_breakable_by_hand = 3,
+            floodable = 1,
+        },
+    })
+end
 
-minetest.register_craftitem("ore_dust:gold_dust", {
-    description = "Gold Dust",
-    inventory_image = "gold_dust.png",
-    groups = {mineral_dust=1},
-})
-
-minetest.register_craftitem("ore_dust:copper_dust", {
-    description = "Copper Dust",
-    inventory_image = "copper_dust.png",
-    groups = {mineral_dust=1},
-})
-
-minetest.register_craftitem("ore_dust:iron_dust", {
-    description = "Iron Dust",
-    inventory_image = "iron_dust.png",
-    groups = {mineral_dust=1},
-})
-
-minetest.register_craftitem("ore_dust:coal_dust", {
-    description = "Coal Dust",
-    inventory_image = "coal_dust.png",
-    groups = {mineral_dust=1},
-})
-
-minetest.register_craftitem("ore_dust:obsidian_dust", {
-    description = "Obsidian Dust",
-    inventory_image = "coal_dust.png^[colorize:#4a1d63:95",
-    groups = {mineral_dust=1},
-})
+-- Register placeable dust nodes
+register_placeable_dust("ore_dust:diamond_dust", "Diamond Dust", "diamond_dust.png")
+register_placeable_dust("ore_dust:gold_dust", "Gold Dust", "gold_dust.png")
+register_placeable_dust("ore_dust:copper_dust", "Copper Dust", "copper_dust.png")
+register_placeable_dust("ore_dust:iron_dust", "Iron Dust", "iron_dust.png")
+register_placeable_dust("ore_dust:coal_dust", "Coal Dust", "coal_dust.png")
+register_placeable_dust("ore_dust:obsidian_dust", "Obsidian Dust", "coal_dust.png^[colorize:#4a1d63:95")
 
 -- Register crafting recipes to convert dust back to items
 minetest.register_craft({
@@ -81,30 +75,19 @@ minetest.register_craft({
     },
 })
 
--- Add silver dust definition after other dust items
-minetest.register_craftitem("ore_dust:silver_dust", {
-    description = "Silver Dust",
-    inventory_image = "silver_dust.png",
-    groups = {mineral_dust=1},
-})
-
--- Add silver crafting recipe after other dust recipes
-minetest.register_craft({
-    output = "default:silver_ingot",
-    recipe = {
-        {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
-        {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
-        {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
-    },
-})
-
 -- Optional moreores dusts
 if minetest.get_modpath("moreores") then
-    minetest.register_craftitem("ore_dust:tin_dust", {
-        description = "Tin Dust",
-        inventory_image = "tin_dust.png",
-        groups = {mineral_dust=1},
+    register_placeable_dust("ore_dust:silver_dust", "Silver Dust", "silver_dust.png")
+    minetest.register_craft({
+        output = "moreores:silver_ingot",
+        recipe = {
+            {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
+            {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
+            {"ore_dust:silver_dust", "ore_dust:silver_dust", "ore_dust:silver_dust"},
+        },
     })
+
+    register_placeable_dust("ore_dust:tin_dust", "Tin Dust", "tin_dust.png")
     minetest.register_craft({
         output = "moreores:tin_ingot",
         recipe = {
@@ -114,11 +97,7 @@ if minetest.get_modpath("moreores") then
         },
     })
 
-    minetest.register_craftitem("ore_dust:mithril_dust", {
-        description = "Mithril Dust",
-        inventory_image = "mithril_dust.png",
-        groups = {mineral_dust=1},
-    })
+    register_placeable_dust("ore_dust:mithril_dust", "Mithril Dust", "mithril_dust.png")
     minetest.register_craft({
         output = "moreores:mithril_ingot",
         recipe = {

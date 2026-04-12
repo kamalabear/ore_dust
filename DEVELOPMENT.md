@@ -12,24 +12,40 @@
 
 ---
 
-## Dust item registration
+## Dust node registration
 
-All dusts are registered as **craftitems** in `dusts.lua`. Each entry is a table defining:
+All dusts are registered as **placeable nodes** in `dusts.lua` via a helper:
 
 ```lua
-minetest.register_craftitem("ore_dust:<name>_dust", {
-    description = "<Name> Dust",
-    inventory_image = "<name>_dust.png",
-    groups = { mineral_dust = 1 },
-    stack_max = 64,
-})
+local function register_placeable_dust(name, description, image)
+    minetest.register_node(name, {
+        description = description,
+        drawtype = "plantlike",
+        visual_scale = 0.4,
+        tiles = {image},
+        inventory_image = image,
+        wield_image = image,
+        paramtype = "light",
+        sunlight_propagates = true,
+        walkable = false,
+        buildable_to = true,
+        floodable = true,
+        groups = {
+            mineral_dust = 1,
+            attached_node = 1,
+            snappy = 3,
+            oddly_breakable_by_hand = 3,
+            floodable = 1,
+        },
+    })
+end
 ```
 
 ### Properties
 
-- **Type:** Craftitem (not a node or tool)
+- **Type:** Placeable node (`drawtype = "plantlike"`)
 - **Group:** All dusts have `mineral_dust = 1`
-- **Stack:** 64 items per stack
+- **Placement:** Decorative dust pile; non-walkable and buildable-to
 - **Texture:** Stored in `textures/` as `<name>_dust.png`
 
 ---
@@ -46,13 +62,12 @@ minetest.register_craftitem("ore_dust:<name>_dust", {
 | Iron | `ore_dust:iron_dust` | `iron_dust.png` | Included |
 | Coal | `ore_dust:coal_dust` | `coal_dust.png` | Included |
 | Obsidian | `ore_dust:obsidian_dust` | `coal_dust.png` (colorized) | Colorized at load time |
-| Silver | `ore_dust:silver_dust` | `silver_dust.png` | Included |
-| Indium | `ore_dust:indium_dust` | `indium_dust.png` | Included |
 
 ### Optional dusts (if moreores installed)
 
 | Dust name | Registered as | Texture | Requires |
 |-----------|---|---------|----------|
+| Silver | `ore_dust:silver_dust` | `silver_dust.png` | `moreores` mod |
 | Tin | `ore_dust:tin_dust` | `tin_dust.png` | `moreores` mod |
 | Mithril | `ore_dust:mithril_dust` | `mithril_dust.png` | `moreores` mod |
 
@@ -62,16 +77,15 @@ minetest.register_craftitem("ore_dust:<name>_dust", {
 
 ### Dust-to-ingot conversion
 
-Each dust has a **shapeless recipe** converting 9 dusts back to 1 ingot/gem:
+Each dust has a **3x3 recipe** converting 9 dusts back to 1 ingot/gem:
 
 ```lua
 minetest.register_craft({
-    type = "shapeless",
     output = "<ingot_name>",
     recipe = {
-        "ore_dust:<dust_name>",
-        "ore_dust:<dust_name>",
-        -- ... (9 total)
+        {"ore_dust:<dust_name>", "ore_dust:<dust_name>", "ore_dust:<dust_name>"},
+        {"ore_dust:<dust_name>", "ore_dust:<dust_name>", "ore_dust:<dust_name>"},
+        {"ore_dust:<dust_name>", "ore_dust:<dust_name>", "ore_dust:<dust_name>"},
     },
 })
 ```
@@ -80,12 +94,11 @@ minetest.register_craft({
 
 ```lua
 minetest.register_craft({
-    type = "shapeless",
     output = "default:diamond",
     recipe = {
-        "ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust",
-        "ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust",
-        "ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust",
+        {"ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust"},
+        {"ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust"},
+        {"ore_dust:diamond_dust", "ore_dust:diamond_dust", "ore_dust:diamond_dust"},
     },
 })
 ```
@@ -96,14 +109,22 @@ minetest.register_craft({
 
 ### Adding custom dusts
 
-To add a new dust to your mod, simply register a craftitem with the `mineral_dust` group:
+To add a new dust to your mod, register a placeable node with the `mineral_dust` group:
 
 ```lua
-minetest.register_craftitem("mymod:custom_dust", {
+minetest.register_node("mymod:custom_dust", {
     description = "Custom Dust",
+    drawtype = "plantlike",
+    visual_scale = 0.4,
+    tiles = {"custom_dust.png"},
     inventory_image = "custom_dust.png",
+    wield_image = "custom_dust.png",
+    paramtype = "light",
+    sunlight_propagates = true,
+    walkable = false,
+    buildable_to = true,
+    floodable = true,
     groups = { mineral_dust = 1 },
-    stack_max = 64,
 })
 ```
 
@@ -111,12 +132,11 @@ Then add a craft recipe to convert 9× dusts back to the original:
 
 ```lua
 minetest.register_craft({
-    type = "shapeless",
     output = "mymod:custom_ingot",
     recipe = {
-        "mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust",
-        "mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust",
-        "mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust",
+        {"mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust"},
+        {"mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust"},
+        {"mymod:custom_dust", "mymod:custom_dust", "mymod:custom_dust"},
     },
 })
 ```
@@ -128,10 +148,10 @@ Crucible and other smelters will automatically include custom dusts in their loo
 If your mod defines a crucible-like smelter, you can incorporate ore_dust dust bonuses by:
 
 1. Depending on `ore_dust` in `mod.conf`
-2. At bonus-roll time, selecting a random registered dust:
+2. At bonus-roll time, selecting a random registered dust from all items:
    ```lua
    local dust_options = {}
-   for item, def in pairs(minetest.registered_craftitems) do
+   for item, def in pairs(minetest.registered_items) do
        if minetest.get_item_group(item, "mineral_dust") > 0 then
            table.insert(dust_options, item)
        end
@@ -144,9 +164,12 @@ If your mod defines a crucible-like smelter, you can incorporate ore_dust dust b
 ## Compatibility notes
 
 - **Obsidian Dust:** Uses a colorized version of the coal dust texture (dark gray instead of black). The colorization happens at mod load via Minetest's item definition system.
-- **Moreores support:** All moreores dusts (tin, mithril, silver, indium) are registered only if moreores is detected as active.
-- **Indium:** Pre-5.6 versions of moreores may not have indium; ore_dust attempts registration regardless for forward compatibility.
+- **Moreores support:** Optional dusts (silver, tin, mithril) are registered only if moreores is detected as active.
 
 ## License
 
 See [LICENSE](LICENSE).
+
+
+## Future enhancements
+- **Add grinding:** Add dust generation through grinding (and other means?)

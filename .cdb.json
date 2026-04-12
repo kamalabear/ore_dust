@@ -1,0 +1,17 @@
+{
+  "$schema": "https://content.luanti.org/api/cdb_schema/",
+  "type": "MOD",
+  "name": "ore_dust",
+  "title": "Ore Dust",
+  "short_description": "Craftable mineral dusts for ore economy, crafting loops, and cross-mod compatibility.",
+  "dev_state": "ACTIVELY_DEVELOPED",
+  "ai_disclosure": "ASSISTED",
+  "tags": ["crafting", "resources", "economy", "library"],
+  "license": "MIT",
+  "media_license": "MIT",
+  "long_description": "Ore Dust introduces mineral dust piles as compact resource units for crafting, decoration, and interoperability.\n\nKey features:\n- Core dust set for vanilla resources (diamond, gold, copper, iron, coal, obsidian).\n- Optional silver, tin, and mithril dusts when moreores is installed.\n- Placeable dust nodes for scene dressing and builds.\n- Shared mineral_dust group for cross-mod recipe and bonus-drop integration.\n- Clean interoperability with crucible/smelter gameplay loops.\n\nCompatibility:\n- Required: default\n- Optional: moreores",
+  "repo": "https://github.com/kamalabear/ore_dust",
+  "issue_tracker": "https://github.com/kamalabear/ore_dust/issues",
+  "forum_url": "https://github.com/kamalabear/ore_dust/discussions",
+  "website": "https://github.com/kamalabear/ore_dust"
+}
