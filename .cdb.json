@@ -4,7 +4,7 @@
   "name": "ore_dust",
   "title": "Ore Dust",
   "short_description": "Craftable mineral dusts for ore economy, crafting loops, and cross-mod compatibility.",
-  "dev_state": "ACTIVELY_DEVELOPED",
+  "dev_state": "WIP",
   "ai_disclosure": "ASSISTED",
   "tags": ["crafting", "resources", "economy", "library"],
   "license": "MIT",
