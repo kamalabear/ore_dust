@@ -2,9 +2,9 @@
 
 ## What it does
 
-Ore Dust provides a collection of mineral dusts — finely ground versions of ores and gems — that can be reassembled into their original ingots or gems through crafting. Each dust is a placeable node marked with the `mineral_dust` group, making it recognizable to other mods.
+Ore Dust provides a collection of mineral dusts — finely ground versions of ores and gems. The primary way to convert dusts back to ingots is through **direct crafting**: combine 9 dusts of the same type in a 3×3 grid to produce the corresponding ingot or gem.
 
-Dusts are commonly dropped as bonus loot from crucible-type smelters (like the Lava Crucible), and they can also be obtained by crafting.
+Each dust is a placeable node marked with the `mineral_dust` group, making it recognizable to other mods. Dusts are commonly dropped as bonus loot from crucible-type smelters (like the Lava Crucible), and they can also be obtained by crafting.
 
 ---
 
@@ -31,26 +31,20 @@ When the `moreores` mod is installed:
 | Tin Dust | 1× Tin Ingot | Yes |
 | Mithril Dust | 1× Mithril Ingot | Yes |
 
----
+## Direct Crafting
 
-## Crafting dusts
+Combine 9 dusts of the same type in a 3×3 crafting grid to produce the corresponding ingot or gem. This is the primary dust-to-ore conversion method.
 
-Each dust is registered with a 3x3 recipe:
-
-**3x3 [Dust] → 1x [Ingot/Gem]**
+**9× [Dust] → 1× [Ingot/Gem]**
 
 Examples:
 - 9× Diamond Dust → 1× Diamond
 - 9× Gold Dust → 1× Gold Ingot
 - 9× Coal Dust → 1× Coal Lump
-- 9× Silver Dust → 1× Silver Ingot (only with moreores)
-- 9× Tin Dust → 1× Tin Ingot (only with moreores)
-
-Use your recipe book (if enabled) to see all available conversions.
 
 ---
 
-## Using dusts
+## Using Dusts
 
 ### As placeable decoration
 
@@ -80,4 +74,14 @@ Any mod can include dusts in its recipes. Since all dusts share the `mineral_dus
 
 ## Configuration
 
-No in-game settings are exposed by ore_dust. Dust items are registered at mod load time based on installed dependencies.
+### Direct Crafting (Default, Enabled)
+
+By default, direct 9-dust → ingot crafting is enabled. This is the intended dust-to-ore conversion path.
+
+### Disable Direct Crafting
+
+**Setting:** `ore_dust.enable_direct_dust_crafting`
+- **Type:** Boolean (checkbox in settings)
+- **Default:** Enabled (checked)
+
+When disabled, the 9-dust → ingot crafting recipes are removed. Available in Minetest Settings under "Ore Dust" category as "Enable Direct Dust Crafting".

@@ -3,9 +3,10 @@
 ## File structure
 
 | File | Purpose |
-|---|---|
-| `init.lua` | Entry point — loads `dusts.lua` |
+|---|---|---|
+| `init.lua` | Entry point — loads `dusts.lua` and `migration.lua` |
 | `dusts.lua` | All dust item definitions and crafting recipes |
+| `migration.lua` | One-time migration of legacy bottled dust items (can be removed after all worlds upgraded) |
 | `mod.conf` | Mod name, display name, description, `depends`, `optional_depends` |
 | `textures/` | All dust textures (13 variants) |
 | `LICENSE` | MIT license |
@@ -73,9 +74,41 @@ end
 
 ---
 
+## Direct Dust-to-Ingot Crafting
+
+### Configuration
+
+Direct 9-dust → ingot crafting is **enabled by default**. Disable it with:
+
+**Setting:** `ore_dust.enable_direct_dust_crafting`
+- **Type:** Boolean
+- **Default:** `true`
+
+To disable, add to `minetest.conf`:
+
+```
+ore_dust.enable_direct_dust_crafting = false
+```
+
+### Implementation
+
+In `dusts.lua`:
+
+```lua
+local enable_direct = minetest.settings:get_bool("ore_dust.enable_direct_dust_crafting", true)
+
+if enable_direct then
+    -- Register 9-dust → ingot recipes
+end
+```
+
+All direct crafting recipes are wrapped in this config check, allowing servers/worlds to disable them if desired.
+
+---
+
 ## Crafting recipes
 
-### Dust-to-ingot conversion
+### Direct Dust-to-Ingot Recipes (Default, Enabled)
 
 Each dust has a **3x3 recipe** converting 9 dusts back to 1 ingot/gem:
 
@@ -173,3 +206,4 @@ See [LICENSE](LICENSE).
 
 ## Future enhancements
 - **Add grinding:** Add dust generation through grinding (and other means?)
+- **De-dup technic:** The technic system also introduces ore dusts; when technic is loaded, we should not define the same ore dusts they already have defined.

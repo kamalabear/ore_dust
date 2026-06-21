@@ -1,0 +1,3 @@
+# Ore Dust configuration
+
+ore_dust.enable_direct_dust_crafting (Enable Direct Dust Crafting) bool true

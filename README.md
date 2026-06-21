@@ -2,7 +2,9 @@
 
 Adds mineral dust nodes for major ores and gems. Six base dusts are provided — diamond, gold, copper, iron, coal, and obsidian — with optional expansion to silver, tin, and mithril when compatible mods are installed. Each dust is placeable and marked with the `mineral_dust` group, enabling cross-mod compatibility.
 
-Dusts serve three primary purposes: crafting (9 dusts → 1 ingot/gem), decoration (small placeable dust piles), and optional bonus drops from crucible-type smelters like the Lava Crucible.
+Dusts serve two primary purposes: **direct crafting** (9 dusts → ingot via 3×3 crafting grid) and decoration (small placeable dust piles), plus optional bonus drops from crucible-type smelters like the Lava Crucible.
+
+Direct 9-dust → ingot crafting is enabled by default. It can be disabled via server settings if desired.
 
 ---
 

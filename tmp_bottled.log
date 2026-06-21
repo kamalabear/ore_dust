@@ -1,0 +1,216 @@
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 998: name="ore_dust:bottled_diamond_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_diamond_dust", recipe={ "","ore_dust:diamond_dust",""; "ore_dust:diamond_dust","default:glass_bottle","ore_dust:diamond_dust"; "ore_dust:diamond_dust","ore_dust:diamond_dust","o
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:diamond", recipe="ore_dust:bottled_diamond_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 999: name="ore_dust:bottled_gold_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_gold_dust", recipe={ "","ore_dust:gold_dust",""; "ore_dust:gold_dust","default:glass_bottle","ore_dust:gold_dust"; "ore_dust:gold_dust","ore_dust:gold_dust","ore_dust:gold_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:gold_ingot", recipe="ore_dust:bottled_gold_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1000: name="ore_dust:bottled_copper_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_copper_dust", recipe={ "","ore_dust:copper_dust",""; "ore_dust:copper_dust","default:glass_bottle","ore_dust:copper_dust"; "ore_dust:copper_dust","ore_dust:copper_dust","ore_dus
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:copper_ingot", recipe="ore_dust:bottled_copper_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1001: name="ore_dust:bottled_iron_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_iron_dust", recipe={ "","ore_dust:iron_dust",""; "ore_dust:iron_dust","default:glass_bottle","ore_dust:iron_dust"; "ore_dust:iron_dust","ore_dust:iron_dust","ore_dust:iron_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:steel_ingot", recipe="ore_dust:bottled_iron_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1002: name="ore_dust:bottled_coal_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_coal_dust", recipe={ "","ore_dust:coal_dust",""; "ore_dust:coal_dust","default:glass_bottle","ore_dust:coal_dust"; "ore_dust:coal_dust","ore_dust:coal_dust","ore_dust:coal_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:coal_lump", recipe="ore_dust:bottled_coal_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1003: name="ore_dust:bottled_obsidian_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_obsidian_dust", recipe={ "","ore_dust:obsidian_dust",""; "ore_dust:obsidian_dust","default:glass_bottle","ore_dust:obsidian_dust"; "ore_dust:obsidian_dust","ore_dust:obsidian_du
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:obsidian", recipe="ore_dust:bottled_obsidian_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1007: name="ore_dust:bottled_silver_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_silver_dust", recipe={ "","ore_dust:silver_dust",""; "ore_dust:silver_dust","default:glass_bottle","ore_dust:silver_dust"; "ore_dust:silver_dust","ore_dust:silver_dust","ore_dus
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:silver_ingot", recipe="ore_dust:bottled_silver_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1008: name="ore_dust:bottled_tin_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_tin_dust", recipe={ "","ore_dust:tin_dust",""; "ore_dust:tin_dust","default:glass_bottle","ore_dust:tin_dust"; "ore_dust:tin_dust","ore_dust:tin_dust","ore_dust:tin_dust" }, rep
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:tin_ingot", recipe="ore_dust:bottled_tin_dust", cooktime=10), replacements={})
+2026-06-07 15:57:19: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 15:57:19: VERBOSE[ServerStart]: NodeDefManager: registering content id 1009: name="ore_dust:bottled_mithril_dust"
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_mithril_dust", recipe={ "","ore_dust:mithril_dust",""; "ore_dust:mithril_dust","default:glass_bottle","ore_dust:mithril_dust"; "ore_dust:mithril_dust","ore_dust:mithril_dust","o
+2026-06-07 15:57:19: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:mithril_ingot", recipe="ore_dust:bottled_mithril_dust", cooktime=10), replacements={})
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_diamond_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_copper_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_iron_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_obsidian_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_silver_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_tin_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_mithril_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_gold_dust (material: dust, weight: 10)
+2026-06-07 15:57:35: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_coal_dust (material: dust, weight: 10)
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 15:57:41: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_diamond_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_gold_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_copper_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_iron_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_coal_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_obsidian_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_silver_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_tin_dust
+2026-06-07 15:57:41: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_mithril_dust
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_coal_dust/dust_bottle_coal.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_copper_dust/dust_bottle_copper.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_diamond_dust/dust_bottle_diamond.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_gold_dust/dust_bottle_gold.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_iron_dust/dust_bottle_iron.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_mithril_dust/dust_bottle_mithril.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_obsidian_dust/dust_bottle_obsidian.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_silver_dust/dust_bottle_silver.png"
+2026-06-07 15:58:17: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_tin_dust/dust_bottle_tin.png"
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 998: name="ore_dust:bottled_diamond_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_diamond_dust", recipe={ "ore_dust:diamond_dust","ore_dust:diamond_dust","ore_dust:diamond_dust"; "ore_dust:diamond_dust","default:glass_bottle","ore_dust:diamond_dust"; "ore_dus
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:diamond", recipe="ore_dust:bottled_diamond_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 999: name="ore_dust:bottled_gold_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_gold_dust", recipe={ "ore_dust:gold_dust","ore_dust:gold_dust","ore_dust:gold_dust"; "ore_dust:gold_dust","default:glass_bottle","ore_dust:gold_dust"; "ore_dust:gold_dust","ore_
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:gold_ingot", recipe="ore_dust:bottled_gold_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1000: name="ore_dust:bottled_copper_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_copper_dust", recipe={ "ore_dust:copper_dust","ore_dust:copper_dust","ore_dust:copper_dust"; "ore_dust:copper_dust","default:glass_bottle","ore_dust:copper_dust"; "ore_dust:copp
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:copper_ingot", recipe="ore_dust:bottled_copper_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1001: name="ore_dust:bottled_iron_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_iron_dust", recipe={ "ore_dust:iron_dust","ore_dust:iron_dust","ore_dust:iron_dust"; "ore_dust:iron_dust","default:glass_bottle","ore_dust:iron_dust"; "ore_dust:iron_dust","ore_
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:steel_ingot", recipe="ore_dust:bottled_iron_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1002: name="ore_dust:bottled_coal_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_coal_dust", recipe={ "ore_dust:coal_dust","ore_dust:coal_dust","ore_dust:coal_dust"; "ore_dust:coal_dust","default:glass_bottle","ore_dust:coal_dust"; "ore_dust:coal_dust","ore_
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:coal_lump", recipe="ore_dust:bottled_coal_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1003: name="ore_dust:bottled_obsidian_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_obsidian_dust", recipe={ "ore_dust:obsidian_dust","ore_dust:obsidian_dust","ore_dust:obsidian_dust"; "ore_dust:obsidian_dust","default:glass_bottle","ore_dust:obsidian_dust"; "o
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:obsidian", recipe="ore_dust:bottled_obsidian_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1007: name="ore_dust:bottled_silver_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_silver_dust", recipe={ "ore_dust:silver_dust","ore_dust:silver_dust","ore_dust:silver_dust"; "ore_dust:silver_dust","default:glass_bottle","ore_dust:silver_dust"; "ore_dust:silv
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:silver_ingot", recipe="ore_dust:bottled_silver_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1008: name="ore_dust:bottled_tin_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_tin_dust", recipe={ "ore_dust:tin_dust","ore_dust:tin_dust","ore_dust:tin_dust"; "ore_dust:tin_dust","default:glass_bottle","ore_dust:tin_dust"; "ore_dust:tin_dust","ore_dust:ti
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:tin_ingot", recipe="ore_dust:bottled_tin_dust", cooktime=10), replacements={})
+2026-06-07 16:07:51: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 16:07:51: VERBOSE[ServerStart]: NodeDefManager: registering content id 1009: name="ore_dust:bottled_mithril_dust"
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_mithril_dust", recipe={ "ore_dust:mithril_dust","ore_dust:mithril_dust","ore_dust:mithril_dust"; "ore_dust:mithril_dust","default:glass_bottle","ore_dust:mithril_dust"; "ore_dus
+2026-06-07 16:07:51: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:mithril_ingot", recipe="ore_dust:bottled_mithril_dust", cooktime=10), replacements={})
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_diamond_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_gold_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_copper_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_iron_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_obsidian_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_silver_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_mithril_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_coal_dust (material: dust, weight: 10)
+2026-06-07 16:08:05: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_tin_dust (material: dust, weight: 10)
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 16:08:12: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_diamond_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_gold_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_copper_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_iron_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_coal_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_obsidian_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_silver_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_tin_dust
+2026-06-07 16:08:12: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_mithril_dust
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_coal_dust/dust_bottle_coal.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_copper_dust/dust_bottle_copper.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_diamond_dust/dust_bottle_diamond.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_gold_dust/dust_bottle_gold.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_iron_dust/dust_bottle_iron.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_mithril_dust/dust_bottle_mithril.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_obsidian_dust/dust_bottle_obsidian.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_silver_dust/dust_bottle_silver.png"
+2026-06-07 16:08:30: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_tin_dust/dust_bottle_tin.png"
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 998: name="ore_dust:bottled_diamond_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_diamond_dust", recipe={ "ore_dust:diamond_dust","ore_dust:diamond_dust","ore_dust:diamond_dust"; "ore_dust:diamond_dust","default:glass_bottle","ore_dust:diamond_dust"; "ore_dus
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:diamond", recipe="ore_dust:bottled_diamond_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 999: name="ore_dust:bottled_gold_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_gold_dust", recipe={ "ore_dust:gold_dust","ore_dust:gold_dust","ore_dust:gold_dust"; "ore_dust:gold_dust","default:glass_bottle","ore_dust:gold_dust"; "ore_dust:gold_dust","ore_
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:gold_ingot", recipe="ore_dust:bottled_gold_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1000: name="ore_dust:bottled_copper_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_copper_dust", recipe={ "ore_dust:copper_dust","ore_dust:copper_dust","ore_dust:copper_dust"; "ore_dust:copper_dust","default:glass_bottle","ore_dust:copper_dust"; "ore_dust:copp
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:copper_ingot", recipe="ore_dust:bottled_copper_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1001: name="ore_dust:bottled_iron_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_iron_dust", recipe={ "ore_dust:iron_dust","ore_dust:iron_dust","ore_dust:iron_dust"; "ore_dust:iron_dust","default:glass_bottle","ore_dust:iron_dust"; "ore_dust:iron_dust","ore_
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:steel_ingot", recipe="ore_dust:bottled_iron_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1002: name="ore_dust:bottled_coal_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_coal_dust", recipe={ "ore_dust:coal_dust","ore_dust:coal_dust","ore_dust:coal_dust"; "ore_dust:coal_dust","default:glass_bottle","ore_dust:coal_dust"; "ore_dust:coal_dust","ore_
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:coal_lump", recipe="ore_dust:bottled_coal_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1003: name="ore_dust:bottled_obsidian_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_obsidian_dust", recipe={ "ore_dust:obsidian_dust","ore_dust:obsidian_dust","ore_dust:obsidian_dust"; "ore_dust:obsidian_dust","default:glass_bottle","ore_dust:obsidian_dust"; "o
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="default:obsidian", recipe="ore_dust:bottled_obsidian_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1007: name="ore_dust:bottled_silver_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_silver_dust", recipe={ "ore_dust:silver_dust","ore_dust:silver_dust","ore_dust:silver_dust"; "ore_dust:silver_dust","default:glass_bottle","ore_dust:silver_dust"; "ore_dust:silv
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:silver_ingot", recipe="ore_dust:bottled_silver_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1008: name="ore_dust:bottled_tin_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_tin_dust", recipe={ "ore_dust:tin_dust","ore_dust:tin_dust","ore_dust:tin_dust"; "ore_dust:tin_dust","default:glass_bottle","ore_dust:tin_dust"; "ore_dust:tin_dust","ore_dust:ti
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:tin_ingot", recipe="ore_dust:bottled_tin_dust", cooktime=10), replacements={})
+2026-06-07 16:22:41: TRACE[ServerStart]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 16:22:41: VERBOSE[ServerStart]: NodeDefManager: registering content id 1009: name="ore_dust:bottled_mithril_dust"
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (shaped, output="ore_dust:bottled_mithril_dust", recipe={ "ore_dust:mithril_dust","ore_dust:mithril_dust","ore_dust:mithril_dust"; "ore_dust:mithril_dust","default:glass_bottle","ore_dust:mithril_dust"; "ore_dus
+2026-06-07 16:22:41: TRACE[ServerStart]: registerCraft: registering craft definition: (cooking, output="moreores:mithril_ingot", recipe="ore_dust:bottled_mithril_dust", cooktime=10), replacements={})
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_diamond_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_gold_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_copper_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_coal_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_obsidian_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_silver_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_tin_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_mithril_dust (material: dust, weight: 10)
+2026-06-07 16:22:56: VERBOSE[ServerStart]: [lava_crucible] Auto-registered dust: ore_dust:bottled_iron_dust (material: dust, weight: 10)
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_coal_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_copper_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_diamond_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_gold_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_iron_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_mithril_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_obsidian_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_silver_dust
+2026-06-07 16:23:03: TRACE[Main]: ItemDefManager: registering ore_dust:bottled_tin_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_diamond_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_gold_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_copper_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_iron_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_coal_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_obsidian_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_silver_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_tin_dust
+2026-06-07 16:23:03: TRACE[Main]: NodeDef: deserialized ore_dust:bottled_mithril_dust
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_coal_dust/dust_bottle_coal.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_copper_dust/dust_bottle_copper.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_diamond_dust/dust_bottle_diamond.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_gold_dust/dust_bottle_gold.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_iron_dust/dust_bottle_iron.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_mithril_dust/dust_bottle_mithril.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_obsidian_dust/dust_bottle_obsidian.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_silver_dust/dust_bottle_silver.png"
+2026-06-07 16:23:10: INFO[Main]: Lazily creating item texture and mesh for "ore_dust:bottled_tin_dust/dust_bottle_tin.png"
